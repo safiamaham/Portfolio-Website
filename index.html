@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Safia Maham — Portfolio</title>
+  <meta name="description" content="Safia Maham — Frontend Developer. Clean portfolio showcasing projects, skills and contact." />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Safia Maham — Portfolio" />
+  <meta property="og:description" content="Frontend Developer — HTML, CSS, JavaScript. View projects and contact." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- AOS (Animate on Scroll) -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Favicons (optional) -->
+  <link rel="icon" href="assets/favicon.png" type="image/png" />
+</head>
+<body class="light">
+
+  <!-- Page Loader -->
+  <div id="page-loader" class="loader">
+    <div class="dot-grid">
+      <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+      <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+    </div>
+  </div>
+
+  <!-- Topbar / Navbar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">Your<span class="accent">Name</span></a>
+
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="controls">
+        <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+        <a class="btn-outline" href="safia cv.pdf" download>Download CV</a>
+        <button id="nav-toggle" class="hamburger" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-nav" class="mobile-nav">
+      <a href="#home" onclick="closeMobileNav()">Home</a>
+      <a href="#about" onclick="closeMobileNav()">About</a>
+      <a href="#projects" onclick="closeMobileNav()">Projects</a>
+      <a href="#contact" onclick="closeMobileNav()">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left" data-aos="fade-right">
+          <p class="eyebrow">Hi, I’m</p>
+          <h1 class="hero-title">Safia Maham</h1>
+          <p class="hero-sub">• Frontend Developer , • .Net Developer • UI/UX Enthusiast</p>
+
+          <p class="typing" id="typing"></p>
+
+          <div class="hero-actions">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn-outline" href="https://wa.me/923362327095?text=Hi%20Khadija!%20I%20want%20to%20hire%20you." target="_blank" >Hire Me</a>
+          </div>
+        </div>
+
+        <div class="hero-right" data-aos="fade-left">
+          <div class="profile-card">
+            <img src="profile picture.jpg" alt="Your profile" class="profile-img">
+            <div class="profile-info">
+              <h3>Safia Maham</h3>
+              <p>Frontend Developer , .Net Developer.</p>
+              <div class="socials">
+                <a href="https://www.linkedin.com/in/safia-maham/" aria-label="LinkedIn" target="_blank">LI</a>
+                <a href="https://github.com/safiamaham" target="_blank" aria-label="GitHub">Git</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about section">
+      <div class="container" data-aos="fade-up">
+        <h2 class="section-title">About Safia Maham</h2>
+        <p class="lead">I build simple, accessible, and fully responsive websites using modern HTML and CSS. My focus is always on clean design, performance, and an intuitive user experience. With a strong eye for detail and a passion for usability, I create interfaces that are both visually appealing and easy to navigate.
+
+Along with front-end development, I professionally handle backend development using C#, following solid principles, clean architecture, and proven design patterns. This allows me to deliver well-structured, scalable, and maintainable applications from end to end.
+
+I enjoy turning ideas into reliable digital products and continuously improving my craft through learning and experimentation.
+
+        </p>
+
+        <div class="about-grid">
+          <div>
+            <h4>Skills</h4>
+            <ul>
+              <li>HTML5 &amp; Semantic Markup</li>
+              <li>CSS3 (Flexbox, Grid, Responsive)</li>
+              <li>Accessible UI / Forms</li>
+              <li>.net Framework</li>
+              <li>Project Management</li>
+              <li>Team Building</li>
+              <li>Wordpress Developer</li>
+              <li>Graphics Designer</li>
+              <li>Canva Designer</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Tools</h4>
+            <ul>
+              <li>VS Code • Git</li>
+              <li>Figma </li>
+              <li>Visual Studio</li>
+              <li>PhotoShop</li>
+              <li>Canva</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects section">
+      <div class="container" data-aos="fade-up">
+        <h2 class="section-title">Console Projects</h2>
+
+        <div class="grid projects-grid">
+          <article class="card" data-aos="fade-up" data-aos-delay="50">
+            <img src="order Management System.png" alt="Order Management System">
+            <div class="card-body">
+              <h3>OrderManagementSystem(click code)</h3>
+              <p>Click Code to Watch The Code.</p>
+              <div class="card-actions">
+                <a class="link" href="https://github.com/safiamaham/OrderManagementSystem" target="_blank" >Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-aos="fade-up" data-aos-delay="100">
+            <img src="Library Management System.png" alt="Library Management System">
+            <div class="card-body">
+              <h3>Library Management System</h3>
+              <p>Click Code to Watch The Code.</p>
+              <div class="card-actions">
+                <a class="link" href="https://github.com/safiamaham/LibraryManagementSystremByISP" target="_blank" >Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-aos="fade-up" data-aos-delay="150">
+            <img src="Booking Appointment System.png" alt="Booking Appointment System">
+            <div class="card-body">
+              <h3>Booking Appointment System</h3>
+              <p>Click Code to Watch the Code</p>
+              <div class="card-actions">
+                <a class="link" href="https://github.com/safiamaham/BookingAppointmentSystem" target="_blank">Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta section light-ghost" data-aos="fade-up">
+      <div class="container">
+        <div class="cta-inner">
+          <h3>Like my work?</h3>
+          <p>Let’s build something great together. I’m available for freelance and full-time roles.</p>
+         <a class="btn" href="#contact">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact section">
+      <div class="container" data-aos="fade-up">
+        <h2 class="section-title">Contact</h2>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h4>Say Hello</h4>
+            <p>Email: <a href="mailto:youremail@example.com">syedahkhadijashah@gmail.com</a></p>
+            <p>Phone: +92 3362327095</p>
+          </div>
+
+          <form id="contact-form" class="contact-form" onsubmit="sendEmail(event)">
+            <label>
+              <span>Name</span>
+              <input type="text" name="from_name" required>
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="reply_to" required>
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="5" required></textarea>
+            </label>
+            <button class="btn" type="submit">Send Message</button>
+            <p id="form-result" class="form-result" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Safia Maham. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button id="scroll-top" title="Back to top">↑</button>
+
+  <!-- Scripts: AOS, EmailJS (optional), Main JS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <!-- EmailJS (only needed if you use sendEmail with EmailJS) -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@2.6.4/dist/email.min.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
